@@ -86,12 +86,11 @@ In this lab, I built a secure Azure network environment with:
 
 ## 📁 ARM Templates
 
-- VM Deployment Template  
-👉 :contentReference[oaicite:0]{index=0}  
+- 🔹 VM Deployment Template  
+  👉 [firewall-centralindia.json](./firewall-centralindia.json)
 
-- Parameters File  
-👉 :contentReference[oaicite:1]{index=1}  
-
+- 🔹 Parameters File  
+  👉 [firewall-centralindia.parameters.json](./firewall-centralindia.parameters.json)
 ---
 
 ## 🧠 Key Learnings
